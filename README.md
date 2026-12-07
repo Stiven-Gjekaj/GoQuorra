@@ -14,7 +14,7 @@ _A worker that dies does not take its job with it_
 
 <p align="center">
   <a href="https://github.com/Stiven-Gjekaj/GoQuorra/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/GoQuorra/ci.yml?branch=main&label=ci&style=flat-square" alt="CI on main"/></a>
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/license-mpl--2.0-green?style=flat-square" alt="MPL-2.0 License"/>
 </p>
 
 <p align="center">
@@ -1440,7 +1440,7 @@ change to revisit each one.
 
 ## License
 
-Released under the MIT License.
+Released under the MPL-2.0 licence. You can use it in any project. Changes to its own files must stay open under the same licence.
 See [LICENSE](LICENSE) for the full text, and [TERMS.md](TERMS.md) for the
 project terms.
 

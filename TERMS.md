@@ -12,7 +12,7 @@ If you do not agree, do not use the Software.
 
 ## 1. Licence
 
-The Software is licensed under the MIT License, in the [LICENSE](LICENSE)
+The Software is licensed under the MPL-2.0 licence, in the [LICENSE](LICENSE)
 file.
 That licence is the authoritative statement of your rights to use, copy,
 modify, and distribute the Software.
@@ -57,7 +57,7 @@ workers that connect to it.
 
 You keep the copyright in what you contribute.
 By opening a pull request you agree that your contribution is licensed under
-the MIT License, on the same terms as the rest of the Software.
+the MPL-2.0 licence, on the same terms as the rest of the Software.
 
 ## 7. Changes
 
